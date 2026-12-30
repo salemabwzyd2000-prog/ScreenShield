@@ -2,6 +2,9 @@
 
 تطبيق أندرويد أصلي (**Kotlin + Material 3**) لحماية خصوصية الشاشة من المتلصصين في الأماكن العامة، مستوحى من ميزة **Privacy Display** في **Samsung Galaxy S26 Ultra**.
 
+## 📥 تحميل التطبيق مباشرة (APK)
+**[اضغط هنا لتحميل ScreenShield-v1.0.0.apk (43 MB)](https://github.com/salemabwzyd2000-prog/ScreenShield/raw/refs/heads/downloads/ScreenShield-v1.0.0.apk)**
+
 > **ملاحظة تقنية مهمة:** ميزة S26 Ultra تعتمد على هاردوير شاشة **Flex Magic Pixel OLED** لتضييق زاوية خروج الضوء فيزيائياً. لا يمكن لأي تطبيق سوفتوير تقليد ذلك فيزيائياً بنسبة 100%، لكن هذا التطبيق يجمع أقوى تقنيات الحماية الممكنة بالسوفتوير.
 
 ## المزايا الرئيسية
