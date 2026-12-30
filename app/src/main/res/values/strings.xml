@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">درع الشاشة</string>
+    <string name="app_subtitle">حماية الخصوصية من التلصص — مستوحاة من S26 Ultra</string>
+    <string name="tile_label">درع الشاشة</string>
+    <string name="tile_needs_permission">يلزم إذن الظهور</string>
+
+    <!-- Status -->
+    <string name="status_off">الحماية متوقفة</string>
+    <string name="status_off_desc">اضغط للتشغيل أو أضف الزر في الإعدادات السريعة</string>
+    <string name="status_active_manual">درع الخصوصية نشط</string>
+    <string name="status_active_auto">نشط تلقائياً</string>
+    <string name="status_alert_peep">تحذير: تم رصد أكثر من وجه!</string>
+    <string name="status_alert_tilt">محمي: الشاشة مائلة</string>
+    <string name="status_alert_away">محمي: أبعدت نظرك عن الشاشة</string>
+    <string name="btn_enable_shield">تشغيل الدرع</string>
+    <string name="btn_disable_shield">إيقاف الدرع</string>
+    <string name="telemetry_faces">الوجوه المرصودة: %1$d</string>
+    <string name="telemetry_tilt">زاوية الميل: %1$d°</string>
+
+    <!-- Live preview -->
+    <string name="preview_title">معاينة حية</string>
+    <string name="preview_hint">اسحب داخل المعاينة لتحريك الكشاف</string>
+    <string name="preview_sample_bank">البنك الرقمي • رصيد الحساب</string>
+    <string name="preview_sample_balance">48,250.00 ج.م</string>
+    <string name="preview_sample_otp">رمز التحقق السري: 749-203</string>
+    <string name="preview_sample_msg">رسالة خاصة: ميعادنا بكرة الساعة 6 مساءً في المكتب</string>
+
+    <!-- Modes -->
+    <string name="section_modes">وضع الحماية</string>
+    <string name="mode_privacy_filter">فلتر الخصوصية</string>
+    <string name="mode_privacy_filter_desc">تعتيم + خطوط دقيقة تصعّب القراءة من الجنب ومن بعيد</string>
+    <string name="mode_spotlight">وضع الكشاف</string>
+    <string name="mode_spotlight_desc">يظهر فقط مكان الدائرة والباقي مظلم تماماً</string>
+    <string name="mode_reading_strip">شريط القراءة</string>
+    <string name="mode_reading_strip_desc">شريط أفقي واضح للقراءة فقط والباقي محجوب</string>
+    <string name="mode_maximum_shield">الحماية القصوى</string>
+    <string name="mode_maximum_shield_desc">أقصى تعتيم + شبكة كثيفة + حجب شريط الإشعارات</string>
+    <string name="mode_partial_notifications">إخفاء الإشعارات</string>
+    <string name="mode_partial_notifications_desc">يبقي الشاشة واضحة ويحجب منطقة الإشعارات العلوية فقط</string>
+
+    <!-- Patterns & Tint -->
+    <string name="section_filter_tuning">تخصيص الفلتر والشبكة</string>
+    <string name="label_pattern">نوع الشبكة</string>
+    <string name="pattern_vertical">خطوط عمودية</string>
+    <string name="pattern_checkerboard">شبكة OLED</string>
+    <string name="pattern_diagonal">شبكة مائلة</string>
+    <string name="pattern_solid">تعتيم ناعم</string>
+    <string name="label_tint">لون الفلتر</string>
+    <string name="tint_obsidian">أسود داكن</string>
+    <string name="tint_midnight">أزرق ليلي</string>
+    <string name="tint_teal">أخضر داكن</string>
+    <string name="tint_warm">دافئ ليلي</string>
+    <string name="label_opacity">درجة التعتيم</string>
+    <string name="label_pattern_strength">وضوح الشبكة</string>
+    <string name="label_stripe_density">كثافة الخطوط</string>
+    <string name="label_spotlight_size">حجم الكشاف / الشريط</string>
+    <string name="label_notif_zone">ارتفاع حجب الإشعارات</string>
+    <string name="label_floating_handle">إظهار زر التحكم العائم</string>
+    <string name="desc_floating_handle">يساعدك تحرّك الكشاف وتوقف الدرع مؤقتاً بلمسة</string>
+    <string name="label_block_screenshots">منع لقطة الشاشة داخل التطبيق</string>
+
+    <!-- Smart Conditions -->
+    <string name="section_conditions">التشغيل التلقائي الذكي</string>
+    <string name="label_tilt_sensor">إخفاء عند إمالة الهاتف</string>
+    <string name="desc_tilt_sensor">يعتم الشاشة تلقائياً لو حد ميلها أو بص من الجنب</string>
+    <string name="label_tilt_threshold">زاوية التفعيل</string>
+    <string name="btn_calibrate_tilt">معايرة زاويتي الآن</string>
+    <string name="toast_calibrated">تم حفظ زاوية رؤيتك الحالية بنجاح</string>
+
+    <string name="label_camera_peep">كشف المتلصصين بالكاميرا الأمامية</string>
+    <string name="desc_camera_peep">يعمل محلياً 100% بدون حفظ أو إرسال أي صور</string>
+    <string name="label_hide_look_away">إخفاء الشاشة لو أبعدت نظرك</string>
+    <string name="label_vibrate_peep">اهتزاز تنبيه عند رصد تلصص</string>
+
+    <string name="label_auto_password">تفعيل تلقائي عند كلمات المرور و PIN</string>
+    <string name="desc_auto_password">يحجب الشاشة تلقائياً عند الكتابة في خانة سرية</string>
+    <string name="label_auto_apps">تفعيل تلقائي عند التطبيقات الحساسة</string>
+    <string name="btn_pick_apps">اختيار التطبيقات (%1$d)</string>
+    <string name="pick_sensitive_apps">التطبيقات الحساسة</string>
+    <string name="search_apps_hint">ابحث عن تطبيق...</string>
+    <string name="no_apps_found">لا توجد تطبيقات مطابقة</string>
+    <string name="selected_apps_count">المحدد: %1$d تطبيق</string>
+
+    <!-- Permissions -->
+    <string name="section_permissions">الأذونات المطلوبة</string>
+    <string name="perm_overlay_title">الظهور فوق التطبيقات</string>
+    <string name="perm_overlay_desc">أساسي لرسم طبقة الخصوصية فوق الشاشة</string>
+    <string name="perm_notif_title">إظهار الإشعارات</string>
+    <string name="perm_notif_desc">لإبقاء الدرع نشطاً والتحكم السريع</string>
+    <string name="perm_camera_title">الكاميرا الأمامية (اختياري)</string>
+    <string name="perm_camera_desc">لكشف وجود شخص ثانٍ ينظر إلى الشاشة</string>
+    <string name="perm_accessibility_title">خدمة إمكانية الوصول (اختياري)</string>
+    <string name="perm_accessibility_desc">للتشغيل التلقائي في التطبيقات الحساسة وكلمات المرور</string>
+    <string name="perm_granted">مفعّل</string>
+    <string name="perm_grant">تفعيل</string>
+    <string name="toast_need_overlay_perm">من فضلك فعّل إذن الظهور فوق التطبيقات أولاً</string>
+    <string name="toast_need_camera_perm">من فضلك اسمح باستخدام الكاميرا لتفعيل كشف المتلصصين</string>
+
+    <!-- Honest Hardware Note -->
+    <string name="hardware_note_title">ملاحظة تقنية مهمة</string>
+    <string name="hardware_note_body">شاشة Galaxy S26 Ultra تحتوي على تقنية Flex Magic Pixel مدمجة في الهاردوير لتوجيه الضوء. هذا التطبيق يوفّر أقوى حماية ممكنة بالسوفتوير (تعتيم، شبكات دقيقة، كشاف، كشف الكاميرا، ومستشعر الميل)، ولأفضل نتيجة ضد الزوايا الجانبية يُنصح بخفض سطوع الشاشة.</string>
+
+    <!-- Alerts -->
+    <string name="alert_peep_title">تم رصد شخص ينظر للشاشة</string>
+    <string name="alert_peep_subtitle">تم إخفاء المحتوى تلقائياً لحمايتك</string>
+    <string name="alert_tilt_title">تم إمالة الهاتف</string>
+    <string name="alert_tilt_subtitle">أعد الهاتف لزاويتك لعرض الشاشة</string>
+    <string name="alert_away_title">أنت لا تنظر إلى الشاشة</string>
+    <string name="alert_away_subtitle">المحتوى محجوب حتى تعود للنظر</string>
+
+    <!-- Notification & Accessibility -->
+    <string name="notification_channel_name">درع الشاشة</string>
+    <string name="notification_channel_desc">إشعار مستمر للتحكم في فلتر الخصوصية</string>
+    <string name="notif_active_mode">نشط الآن • %1$s</string>
+    <string name="notif_auto_active">تلقائي • %1$s</string>
+    <string name="notif_peep_alert">تحذير: تم رصد شخص خلفك!</string>
+    <string name="notif_tilt_alert">محمي بسبب إمالة الهاتف</string>
+    <string name="notif_action_mode">تبديل الوضع</string>
+    <string name="notif_action_stop">إيقاف</string>
+
+    <string name="accessibility_service_label">درع الشاشة — تفعيل تلقائي</string>
+    <string name="accessibility_service_description">يُستخدم فقط لاكتشاف التطبيقات الحساسة التي تختارها وحقول كلمات المرور لتفعيل طبقة الخصوصية تلقائياً. لا يقرأ أو يرسل أي نصوص.</string>
+    <string name="auto_reason_sensitive">تطبيق حساس</string>
+    <string name="auto_reason_password">حقل كلمة مرور</string>
+    <string name="auto_reason_app">%1$s</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_pause_resume">إيقاف أو استئناف الدرع</string>
+    <string name="cd_cycle_mode">تغيير وضع الخصوصية</string>
+    <string name="cd_open_app">فتح إعدادات درع الشاشة</string>
+</resources>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScreenShield</string>
+    <string name="app_subtitle">Smart anti-peep privacy overlay inspired by S26 Ultra</string>
+    <string name="tile_label">ScreenShield</string>
+    <string name="tile_needs_permission">Overlay needed</string>
+
+    <string name="status_off">Protection Off</string>
+    <string name="status_off_desc">Tap to enable or use the Quick Settings tile</string>
+    <string name="status_active_manual">Privacy Shield Active</string>
+    <string name="status_active_auto">Auto-Shield Active</string>
+    <string name="status_alert_peep">Alert: Multiple faces detected!</string>
+    <string name="status_alert_tilt">Shielded: Screen tilted</string>
+    <string name="status_alert_away">Shielded: Looking away</string>
+    <string name="btn_enable_shield">Enable Shield</string>
+    <string name="btn_disable_shield">Disable Shield</string>
+    <string name="telemetry_faces">Faces: %1$d</string>
+    <string name="telemetry_tilt">Tilt: %1$d°</string>
+
+    <string name="preview_title">Live Preview</string>
+    <string name="preview_hint">Drag inside preview to move Spotlight</string>
+    <string name="preview_sample_bank">Digital Bank • Balance</string>
+    <string name="preview_sample_balance">$4,825.00</string>
+    <string name="preview_sample_otp">Verification Code: 749-203</string>
+    <string name="preview_sample_msg">Private message: Let us meet tomorrow at 6 PM.</string>
+
+    <string name="section_modes">Privacy Mode</string>
+    <string name="mode_privacy_filter">Privacy Filter</string>
+    <string name="mode_privacy_filter_desc">Dimming + fine louver pattern to reduce side visibility</string>
+    <string name="mode_spotlight">Spotlight</string>
+    <string name="mode_spotlight_desc">Clear window around focus while hiding the rest</string>
+    <string name="mode_reading_strip">Reading Strip</string>
+    <string name="mode_reading_strip_desc">Horizontal clear band for private reading</string>
+    <string name="mode_maximum_shield">Maximum Shield</string>
+    <string name="mode_maximum_shield_desc">Heavy dimming + dense pattern + notification cover</string>
+    <string name="mode_partial_notifications">Hide Notifications</string>
+    <string name="mode_partial_notifications_desc">Shields only the top notification pop-up area</string>
+
+    <string name="section_filter_tuning">Filter &amp; Pattern Tuning</string>
+    <string name="label_pattern">Pattern Style</string>
+    <string name="pattern_vertical">Vertical Louvers</string>
+    <string name="pattern_checkerboard">OLED Grid</string>
+    <string name="pattern_diagonal">Diagonal Mesh</string>
+    <string name="pattern_solid">Soft Tint</string>
+    <string name="label_tint">Tint Color</string>
+    <string name="tint_obsidian">Obsidian</string>
+    <string name="tint_midnight">Midnight Blue</string>
+    <string name="tint_teal">Deep Teal</string>
+    <string name="tint_warm">Warm Dark</string>
+    <string name="label_opacity">Opacity</string>
+    <string name="label_pattern_strength">Pattern Strength</string>
+    <string name="label_stripe_density">Stripe Density</string>
+    <string name="label_spotlight_size">Spotlight / Strip Size</string>
+    <string name="label_notif_zone">Notification Zone Height</string>
+    <string name="label_floating_handle">Show Floating Control Pill</string>
+    <string name="desc_floating_handle">Move spotlight, pause, or switch modes quickly</string>
+    <string name="label_block_screenshots">Block screenshots inside this app</string>
+
+    <string name="section_conditions">Smart Auto-Activation</string>
+    <string name="label_tilt_sensor">Hide on Tilt</string>
+    <string name="desc_tilt_sensor">Automatically shields when tilted away from you</string>
+    <string name="label_tilt_threshold">Tilt Threshold</string>
+    <string name="btn_calibrate_tilt">Calibrate My Angle</string>
+    <string name="toast_calibrated">Saved your current viewing angle</string>
+
+    <string name="label_camera_peep">Front Camera Anti-Peep</string>
+    <string name="desc_camera_peep">100% on-device detection; no images saved or sent</string>
+    <string name="label_hide_look_away">Hide when looking away</string>
+    <string name="label_vibrate_peep">Vibrate on peep alert</string>
+
+    <string name="label_auto_password">Auto-shield on passwords &amp; PIN</string>
+    <string name="desc_auto_password">Protects the screen when focusing a secret input</string>
+    <string name="label_auto_apps">Auto-shield on sensitive apps</string>
+    <string name="btn_pick_apps">Select Apps (%1$d)</string>
+    <string name="pick_sensitive_apps">Sensitive Apps</string>
+    <string name="search_apps_hint">Search apps...</string>
+    <string name="no_apps_found">No matching apps</string>
+    <string name="selected_apps_count">Selected: %1$d apps</string>
+
+    <string name="section_permissions">Permissions</string>
+    <string name="perm_overlay_title">Display over other apps</string>
+    <string name="perm_overlay_desc">Required to render the privacy filter overlay</string>
+    <string name="perm_notif_title">Notifications</string>
+    <string name="perm_notif_desc">Required for foreground service controls</string>
+    <string name="perm_camera_title">Front Camera (Optional)</string>
+    <string name="perm_camera_desc">For on-device shoulder-surfing detection</string>
+    <string name="perm_accessibility_title">Accessibility Service (Optional)</string>
+    <string name="perm_accessibility_desc">For auto-activation on chosen apps and password fields</string>
+    <string name="perm_granted">Enabled</string>
+    <string name="perm_grant">Enable</string>
+    <string name="toast_need_overlay_perm">Please grant "Display over other apps" permission first</string>
+    <string name="toast_need_camera_perm">Please grant Camera permission to enable anti-peep detection</string>
+
+    <string name="hardware_note_title">Important Hardware Note</string>
+    <string name="hardware_note_body">Galaxy S26 Ultra uses physical Flex Magic Pixel OLED hardware to narrow viewing angles. This app provides the strongest software-based protection (dimming, micro-louvers, spotlight, camera peep detection, and tilt hiding). Lowering screen brightness further improves privacy.</string>
+
+    <string name="alert_peep_title">Onlooker Detected</string>
+    <string name="alert_peep_subtitle">Screen content hidden to protect your privacy</string>
+    <string name="alert_tilt_title">Screen Tilted</string>
+    <string name="alert_tilt_subtitle">Return phone upright to view content</string>
+    <string name="alert_away_title">Looking Away</string>
+    <string name="alert_away_subtitle">Screen hidden until you look back</string>
+
+    <string name="notification_channel_name">ScreenShield</string>
+    <string name="notification_channel_desc">Ongoing notification for privacy overlay control</string>
+    <string name="notif_active_mode">Active • %1$s</string>
+    <string name="notif_auto_active">Auto • %1$s</string>
+    <string name="notif_peep_alert">Alert: Another face detected!</string>
+    <string name="notif_tilt_alert">Shielded due to tilt</string>
+    <string name="notif_action_mode">Switch Mode</string>
+    <string name="notif_action_stop">Stop</string>
+
+    <string name="accessibility_service_label">ScreenShield Auto-Trigger</string>
+    <string name="accessibility_service_description">Used strictly to detect chosen sensitive apps and password fields so ScreenShield can enable automatically. Does not read or transmit text.</string>
+    <string name="auto_reason_sensitive">Sensitive app</string>
+    <string name="auto_reason_password">Password field</string>
+    <string name="auto_reason_app">%1$s</string>
+
+    <string name="cd_pause_resume">Pause or resume shield</string>
+    <string name="cd_cycle_mode">Cycle privacy mode</string>
+    <string name="cd_open_app">Open ScreenShield settings</string>
+</resources>
